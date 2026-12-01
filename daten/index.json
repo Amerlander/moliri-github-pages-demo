@@ -1,0 +1,485 @@
+{
+  "format": "moliri-public-share/1",
+  "share": {
+    "share_id": 4,
+    "name": "Loan request online"
+  },
+  "site": {
+    "title": "Loan request online",
+    "subtitle": null,
+    "artist": null,
+    "fields": {
+      "title": "Objekttitel",
+      "image": "Titelbild",
+      "date": "Datierung",
+      "technique": null,
+      "keywords": null,
+      "description": null,
+      "number": "Inventarnummer",
+      "height": null,
+      "width": null,
+      "depth": null,
+      "status": null,
+      "collection": null,
+      "artist": null
+    },
+    "values": {},
+    "facets": [
+      "year",
+      "technique",
+      "keywords",
+      "status",
+      "collection",
+      "image"
+    ],
+    "labels": {}
+  },
+  "version": "aad5e1433ab3b47a0fb140561432b01b7921ca65",
+  "generated_at": "2026-12-01T13:05:03.978Z",
+  "uri_base": "https://demo.moliri.app",
+  "similar": {
+    "image": 0,
+    "text": 0
+  },
+  "projects": [
+    {
+      "project_id": 905,
+      "name": "Leihanfrage Moderne 2026",
+      "fields": [
+        {
+          "key": "Titelbild",
+          "field_id": 3,
+          "label": "Titelbild",
+          "type": "image"
+        },
+        {
+          "key": "Inventarnummer",
+          "field_id": 1001,
+          "label": "Inventarnummer",
+          "type": "text"
+        },
+        {
+          "key": "Objekttitel",
+          "field_id": 1003,
+          "label": "Objekttitel",
+          "type": "text"
+        },
+        {
+          "key": "Datierung",
+          "field_id": 1013,
+          "label": "Datierung",
+          "type": "text"
+        }
+      ],
+      "objects": [
+        {
+          "object_id": 5,
+          "uri": "https://demo.moliri.app/id/object/5",
+          "ld": "https://demo.moliri.app/ld/object/5",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P901_O5_seed-5-92937",
+              "images": {
+                "256": "assets/P901_O5_seed-5-92937/256_markings-field_crop-field_rotation-field.jpg",
+                "1024": "assets/P901_O5_seed-5-92937/1024_markings-field_crop-field_rotation-field.jpg"
+              },
+              "iiif": "assets/P901_O5_seed-5-92937/iiif/info.json",
+              "uri": "https://demo.moliri.app/id/file/P901_O5_seed-5-92937",
+              "width": 1024,
+              "height": 766,
+              "color": "#2f2c2b"
+            },
+            "Inventarnummer": "1922.1133",
+            "Objekttitel": "Stag at Sharkey's",
+            "Datierung": "1909"
+          }
+        },
+        {
+          "object_id": 2311,
+          "uri": "https://demo.moliri.app/id/object/2311",
+          "ld": "https://demo.moliri.app/ld/object/2311",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "SKH-0112",
+            "Objekttitel": "Mohn und Rittersporn",
+            "Datierung": "um 1930"
+          }
+        },
+        {
+          "object_id": 2313,
+          "uri": "https://demo.moliri.app/id/object/2313",
+          "ld": "https://demo.moliri.app/ld/object/2313",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2313_seed-905-2313-jpg",
+              "images": {
+                "256": "assets/P905_O2313_seed-905-2313-jpg/256.jpg",
+                "1024": "assets/P905_O2313_seed-905-2313-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2313_seed-905-2313-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2313_seed-905-2313-jpg",
+              "width": 928,
+              "height": 1024,
+              "color": "#404f4a"
+            },
+            "Inventarnummer": "SKH-0118",
+            "Objekttitel": "Rehe im Walde II",
+            "Datierung": "1914"
+          }
+        },
+        {
+          "object_id": 2315,
+          "uri": "https://demo.moliri.app/id/object/2315",
+          "ld": "https://demo.moliri.app/ld/object/2315",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2315_seed-905-2315-jpg",
+              "images": {
+                "256": "assets/P905_O2315_seed-905-2315-jpg/256.jpg",
+                "1024": "assets/P905_O2315_seed-905-2315-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2315_seed-905-2315-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2315_seed-905-2315-jpg",
+              "width": 1024,
+              "height": 828,
+              "color": "#7f686c"
+            },
+            "Inventarnummer": "SKH-0121",
+            "Objekttitel": "Tanz im Varieté (Steptanz)",
+            "Datierung": "1911"
+          }
+        },
+        {
+          "object_id": 2317,
+          "uri": "https://demo.moliri.app/id/object/2317",
+          "ld": "https://demo.moliri.app/ld/object/2317",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2317_seed-905-2317-jpg",
+              "images": {
+                "256": "assets/P905_O2317_seed-905-2317-jpg/256.jpg",
+                "1024": "assets/P905_O2317_seed-905-2317-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2317_seed-905-2317-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2317_seed-905-2317-jpg",
+              "width": 841,
+              "height": 1024,
+              "color": "#726065"
+            },
+            "Inventarnummer": "SKH-0122",
+            "Objekttitel": "Zwei Mädchen unter Sonnenschirm",
+            "Datierung": "1910"
+          }
+        },
+        {
+          "object_id": 2319,
+          "uri": "https://demo.moliri.app/id/object/2319",
+          "ld": "https://demo.moliri.app/ld/object/2319",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2319_seed-905-2319-jpg",
+              "images": {
+                "256": "assets/P905_O2319_seed-905-2319-jpg/256.jpg",
+                "1024": "assets/P905_O2319_seed-905-2319-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2319_seed-905-2319-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2319_seed-905-2319-jpg",
+              "width": 1024,
+              "height": 842,
+              "color": "#a09f76"
+            },
+            "Inventarnummer": "SKH-0130",
+            "Objekttitel": "Eselreiter",
+            "Datierung": "1914"
+          }
+        },
+        {
+          "object_id": 2321,
+          "uri": "https://demo.moliri.app/id/object/2321",
+          "ld": "https://demo.moliri.app/ld/object/2321",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "SKH-0131",
+            "Objekttitel": "Dorfkirche (Gelmeroda)",
+            "Datierung": "1913"
+          }
+        },
+        {
+          "object_id": 2323,
+          "uri": "https://demo.moliri.app/id/object/2323",
+          "ld": "https://demo.moliri.app/ld/object/2323",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "SKH-0140",
+            "Objekttitel": "Mutter mit Kind",
+            "Datierung": "1916"
+          }
+        },
+        {
+          "object_id": 2325,
+          "uri": "https://demo.moliri.app/id/object/2325",
+          "ld": "https://demo.moliri.app/ld/object/2325",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2325_seed-905-2325-jpg",
+              "images": {
+                "256": "assets/P905_O2325_seed-905-2325-jpg/256.jpg",
+                "1024": "assets/P905_O2325_seed-905-2325-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2325_seed-905-2325-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2325_seed-905-2325-jpg",
+              "width": 567,
+              "height": 1024,
+              "color": "#7d674d"
+            },
+            "Inventarnummer": "PS 14",
+            "Objekttitel": "Dodo und ihr Bruder",
+            "Datierung": "1908"
+          }
+        },
+        {
+          "object_id": 2327,
+          "uri": "https://demo.moliri.app/id/object/2327",
+          "ld": "https://demo.moliri.app/ld/object/2327",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2327_seed-905-2327-jpg",
+              "images": {
+                "256": "assets/P905_O2327_seed-905-2327-jpg/256.jpg",
+                "1024": "assets/P905_O2327_seed-905-2327-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2327_seed-905-2327-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2327_seed-905-2327-jpg",
+              "width": 725,
+              "height": 1024,
+              "color": "#7993ad"
+            },
+            "Inventarnummer": "PS 15",
+            "Objekttitel": "Russische Tänzerin Mela",
+            "Datierung": "1911"
+          }
+        },
+        {
+          "object_id": 2329,
+          "uri": "https://demo.moliri.app/id/object/2329",
+          "ld": "https://demo.moliri.app/ld/object/2329",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2329_seed-905-2329-jpg",
+              "images": {
+                "256": "assets/P905_O2329_seed-905-2329-jpg/256.jpg",
+                "1024": "assets/P905_O2329_seed-905-2329-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2329_seed-905-2329-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2329_seed-905-2329-jpg",
+              "width": 1024,
+              "height": 794,
+              "color": "#66665e"
+            },
+            "Inventarnummer": "PS 22",
+            "Objekttitel": "Murnau",
+            "Datierung": "1910"
+          }
+        },
+        {
+          "object_id": 2331,
+          "uri": "https://demo.moliri.app/id/object/2331",
+          "ld": "https://demo.moliri.app/ld/object/2331",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "PS 23",
+            "Objekttitel": "Blumen im Garten",
+            "Datierung": "1915"
+          }
+        },
+        {
+          "object_id": 2333,
+          "uri": "https://demo.moliri.app/id/object/2333",
+          "ld": "https://demo.moliri.app/ld/object/2333",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "PS 31",
+            "Objekttitel": "Dorfstraße in Murnau",
+            "Datierung": "1909"
+          }
+        },
+        {
+          "object_id": 2335,
+          "uri": "https://demo.moliri.app/id/object/2335",
+          "ld": "https://demo.moliri.app/ld/object/2335",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2335_seed-905-2335-jpg",
+              "images": {
+                "256": "assets/P905_O2335_seed-905-2335-jpg/256.jpg",
+                "1024": "assets/P905_O2335_seed-905-2335-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2335_seed-905-2335-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2335_seed-905-2335-jpg",
+              "width": 740,
+              "height": 1024,
+              "color": "#737169"
+            },
+            "Inventarnummer": "NB/7",
+            "Objekttitel": "Die Fabrik",
+            "Datierung": "1910"
+          }
+        },
+        {
+          "object_id": 2337,
+          "uri": "https://demo.moliri.app/id/object/2337",
+          "ld": "https://demo.moliri.app/ld/object/2337",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2337_seed-905-2337-jpg",
+              "images": {
+                "256": "assets/P905_O2337_seed-905-2337-jpg/256.jpg",
+                "1024": "assets/P905_O2337_seed-905-2337-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2337_seed-905-2337-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2337_seed-905-2337-jpg",
+              "width": 600,
+              "height": 383,
+              "color": "#6c5f7b"
+            },
+            "Inventarnummer": "NB/8",
+            "Objekttitel": "Rote Stadt",
+            "Datierung": "1909"
+          }
+        },
+        {
+          "object_id": 2339,
+          "uri": "https://demo.moliri.app/id/object/2339",
+          "ld": "https://demo.moliri.app/ld/object/2339",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "NB/11",
+            "Objekttitel": "Badende am Waldteich",
+            "Datierung": "1912"
+          }
+        },
+        {
+          "object_id": 2341,
+          "uri": "https://demo.moliri.app/id/object/2341",
+          "ld": "https://demo.moliri.app/ld/object/2341",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "NB/12",
+            "Objekttitel": "Liegendes Mädchen",
+            "Datierung": "1910"
+          }
+        },
+        {
+          "object_id": 2343,
+          "uri": "https://demo.moliri.app/id/object/2343",
+          "ld": "https://demo.moliri.app/ld/object/2343",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2343_seed-905-2343-jpg",
+              "images": {
+                "256": "assets/P905_O2343_seed-905-2343-jpg/256.jpg",
+                "1024": "assets/P905_O2343_seed-905-2343-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2343_seed-905-2343-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2343_seed-905-2343-jpg",
+              "width": 793,
+              "height": 1024,
+              "color": "#cdcccd"
+            },
+            "Inventarnummer": "NB/19",
+            "Objekttitel": "Der Buchleser",
+            "Datierung": "1936"
+          }
+        },
+        {
+          "object_id": 2345,
+          "uri": "https://demo.moliri.app/id/object/2345",
+          "ld": "https://demo.moliri.app/ld/object/2345",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": "NB/23",
+            "Objekttitel": "Herbstmeer XVIII",
+            "Datierung": "1911"
+          }
+        },
+        {
+          "object_id": 2347,
+          "uri": "https://demo.moliri.app/id/object/2347",
+          "ld": "https://demo.moliri.app/ld/object/2347",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2347_seed-905-2347-jpg",
+              "images": {
+                "256": "assets/P905_O2347_seed-905-2347-jpg/256.jpg",
+                "1024": "assets/P905_O2347_seed-905-2347-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2347_seed-905-2347-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2347_seed-905-2347-jpg",
+              "width": 703,
+              "height": 632,
+              "color": "#acacac"
+            },
+            "Inventarnummer": "SG-1987/14",
+            "Objekttitel": "Fischerdorf",
+            "Datierung": "1911"
+          }
+        },
+        {
+          "object_id": 2349,
+          "uri": "https://demo.moliri.app/id/object/2349",
+          "ld": "https://demo.moliri.app/ld/object/2349",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2349_seed-905-2349-jpg",
+              "images": {
+                "256": "assets/P905_O2349_seed-905-2349-jpg/256.jpg",
+                "1024": "assets/P905_O2349_seed-905-2349-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2349_seed-905-2349-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2349_seed-905-2349-jpg",
+              "width": 726,
+              "height": 1024,
+              "color": "#534e41"
+            },
+            "Inventarnummer": "SG-1987/14",
+            "Objekttitel": "Mädchen im Birkenwald",
+            "Datierung": "um 1903"
+          }
+        },
+        {
+          "object_id": 2351,
+          "uri": "https://demo.moliri.app/id/object/2351",
+          "ld": "https://demo.moliri.app/ld/object/2351",
+          "fields": {
+            "Titelbild": null,
+            "Inventarnummer": null,
+            "Objekttitel": null,
+            "Datierung": "um 1912"
+          }
+        },
+        {
+          "object_id": 2353,
+          "uri": "https://demo.moliri.app/id/object/2353",
+          "ld": "https://demo.moliri.app/ld/object/2353",
+          "fields": {
+            "Titelbild": {
+              "file_id": "P905_O2353_seed-905-2353-jpg",
+              "images": {
+                "256": "assets/P905_O2353_seed-905-2353-jpg/256.jpg",
+                "1024": "assets/P905_O2353_seed-905-2353-jpg/1024.jpg"
+              },
+              "dzi": "assets/P905_O2353_seed-905-2353-jpg/dzi/dzi.dzi",
+              "uri": "https://demo.moliri.app/id/file/P905_O2353_seed-905-2353-jpg",
+              "width": 802,
+              "height": 640,
+              "color": "#6d5f4b"
+            },
+            "Inventarnummer": "o. Nr.",
+            "Objekttitel": "Rote Dächer unter Bäumen",
+            "Datierung": "1913"
+          }
+        }
+      ]
+    }
+  ]
+}

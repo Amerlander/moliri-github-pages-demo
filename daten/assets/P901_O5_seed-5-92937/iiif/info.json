@@ -1,0 +1,55 @@
+{
+    "@context": "http://iiif.io/api/image/3/context.json",
+    "id": "assets/P901_O5_seed-5-92937/iiif",
+    "type": "ImageService3",
+    "profile": "level0",
+    "protocol": "http://iiif.io/api/image",
+    "tiles": [
+        {
+            "scaleFactors": [
+                1,
+                2,
+                4,
+                8,
+                16
+            ],
+            "width": 256
+        }
+    ],
+    "width": 3400,
+    "height": 2542,
+    "sizes": [
+        {
+            "width": 64,
+            "height": 48
+        },
+        {
+            "width": 128,
+            "height": 96
+        },
+        {
+            "width": 213,
+            "height": 159
+        },
+        {
+            "width": 256,
+            "height": 191
+        },
+        {
+            "width": 512,
+            "height": 383
+        },
+        {
+            "width": 1024,
+            "height": 766
+        },
+        {
+            "width": 2048,
+            "height": 1531
+        },
+        {
+            "width": 3400,
+            "height": 2542
+        }
+    ]
+}
